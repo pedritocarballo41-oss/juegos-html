@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pepegames | inicio</title>
+</head>
+
+<body>
+    <link rel="stylesheet" href="style.css">
+    <nav>
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="proyecto.html">Proyecto</a>
+        <a href="desarrollador.html">Desarrollador</a>
+    </nav>
+    <div class="inicio">
+    <h1>bienvenido a mi pagina Pepegames</h1>
+    <h2>aqui podras encontrar juegos de tu preferencia</h2>
+    <br><br>
+    <img src="https://i.pinimg.com/736x/a5/52/53/a55253945e2b2cacc0db1cd7ff7b9fce.jpg" alt="" class="sabroso">
+    <p>si no lo encuentras contactanos para traertelo lo mas pronto posible</p>
+    <input type="text" id="juego" placeholder="nombre del juego">
+    <button onclick="enviar()">enviar</button>
+    <br><br>
+    <footer>Pedro Carvallo</footer>
+    <footer>4°G</footer>
+    <footer>05-06-2026</footer>
+</div>
+</body>
+    <script>
+        function enviar() {
+        let texto = document.getElementById("juego").value;
+        alert("Juego sugerido al desarrollador: " + texto);
+    }
+    </script>
+</html>
